@@ -1,0 +1,146 @@
+.banner {
+  padding: 78px 0 64px;
+}
+
+.banner-content {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 44px;
+}
+
+.banner-text h1 {
+  margin: 0 0 18px;
+  font-size: 62px;
+  line-height: 1.02;
+  color: var(--color-dark);
+}
+
+.banner-text p {
+  margin: 0 0 24px;
+  max-width: 620px;
+  font-size: 18px;
+  line-height: 1.7;
+  color: var(--color-muted);
+}
+
+.banner-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.banner-image {
+  display: flex;
+  justify-content: center;
+}
+
+.banner-visual {
+  position: relative;
+  width: 100%;
+  max-width: 430px;
+  min-height: 390px;
+  border-radius: var(--radius-xl);
+  background: radial-gradient(circle at top, #ffffff 0%, #e5f4ff 48%, #cfe8fb 100%);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+}
+
+.banner-visual::before {
+  content: "";
+  position: absolute;
+  inset: 24px;
+  border-radius: 26px;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+}
+
+.banner-can {
+  position: absolute;
+  object-fit: contain;
+  filter: drop-shadow(0 22px 26px rgba(15, 39, 64, 0.18));
+}
+
+.banner-can-main {
+  width: 220px;
+  left: 40px;
+  top: 46px;
+  transform: rotate(-5deg);
+}
+
+.banner-can-secondary {
+  width: 190px;
+  right: 36px;
+  bottom: 34px;
+  transform: rotate(8deg);
+}
+
+@media (max-width: 992px) {
+  .banner-content {
+    grid-template-columns: 1fr;
+  }
+
+  .banner-text {
+    text-align: center;
+  }
+
+  .banner-text p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .banner-actions {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .banner {
+    padding: 56px 0 40px;
+  }
+
+  .banner-text h1 {
+    font-size: 42px;
+  }
+
+  .banner-text p {
+    font-size: 16px;
+  }
+
+  .banner-visual {
+    min-height: 310px;
+  }
+
+  .banner-can-main {
+    width: 165px;
+    left: 28px;
+    top: 36px;
+  }
+
+  .banner-can-secondary {
+    width: 145px;
+    right: 24px;
+    bottom: 22px;
+  }
+}
+
+@media (max-width: 480px) {
+  .banner-text h1 {
+    font-size: 34px;
+  }
+
+  .banner-visual {
+    min-height: 260px;
+  }
+
+  .banner-can-main {
+    width: 130px;
+    left: 20px;
+    top: 30px;
+  }
+
+  .banner-can-secondary {
+    width: 118px;
+    right: 18px;
+    bottom: 18px;
+  }
+}

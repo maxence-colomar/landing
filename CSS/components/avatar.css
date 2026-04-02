@@ -1,0 +1,16 @@
+.avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.avatar-lg {
+  width: 72px;
+  height: 72px;
+}
+
+.avatar-bordered {
+  border: 3px solid white;
+  box-shadow: var(--shadow-sm);
+}
